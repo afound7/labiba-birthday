@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Happy 18th Birthday Labiba - From Omar</title>
+<style>
+:root{
+  --pink:#ff6ea9; --pink-2:#ff8fc0; --rose:#ff4f9a; --bg:#fff1f7; --deep:#1f0f17;
+  --white:#ffffff; --shadow:0 10px 30px rgba(255, 78, 146, .35);
+  --card:linear-gradient(180deg,#ffe3f0, #ffd3ea 40%, #ffe9f4 100%);
+  --soft:linear-gradient(90deg, #ffd6ea, #ffe9f5);
+}
+*{box-sizing:border-box;}
+html,body{height:100%;margin:0;font-family:system-ui,sans-serif;background:var(--bg);color:#3c1027;scroll-behavior:smooth;}
+a{color:inherit;text-decoration:none;}
+.app{min-height:100vh;display:flex;flex-direction:column;}
+header.hero{position:relative;padding:60px 18px;text-align:center;background:radial-gradient(1200px 500px at 50% -10%,#ffd1e9,#ffe6f4,#fff1f7 70%);overflow:hidden;}
+.glow-title{font-size:clamp(36px,8vw,80px);line-height:1.08;color:#ff3f98;text-shadow:0 0 10px rgba(255,63,152,.6),0 0 25px rgba(255,63,152,.45),0 0 60px rgba(255,63,152,.35);animation: titlePulse 3.2s ease-in-out infinite;font-weight:900;}
+@keyframes titlePulse{0%,100%{filter:drop-shadow(0 0 0 rgba(255,63,152,.0))}50%{filter:drop-shadow(0 0 25px rgba(255,63,152,.65))}}
+.subtitle{font-size:clamp(18px,4vw,32px);margin-top:14px;color:#7a234a;font-weight:700;}
+.nav{margin:32px auto 0;display:flex;flex-wrap:wrap;gap:12px;justify-content:center;max-width:1200px}
+.nav button{padding:14px 20px;border-radius:999px;background:var(--soft);box-shadow:var(--shadow);font-weight:700;border:none;cursor:pointer;transition:transform .1s;}
+.nav button:hover{transform:scale(1.05);box-shadow:0 12px 25px rgba(255,78,146,.5);}
+.nav button:active{transform:scale(.97);}
+main{flex:1}
+.section{max-width:1100px;margin:28px auto;padding:18px;display:none;opacity:0;transform:translateY(30px);transition:opacity 1s ease, transform 1s ease;}
+.section.active{display:block;opacity:1;transform:translateY(0);}
+.card{background:var(--card);border-radius:26px;padding:36px;box-shadow:var(--shadow);position:relative;overflow:hidden;animation:fadeInCard 1s ease forwards;}
+@keyframes fadeInCard{0%{opacity:0;transform:translateY(20px);}100%{opacity:1;transform:translateY(0);}}
+.bigpara{font-size:clamp(18px,2.6vw,26px);line-height:1.9;letter-spacing:.2px;}
+.block{margin:22px 0;}
+.scrollable-text{max-height:400px;overflow-y:auto;padding-right:10px;}
+.scrollable-text::-webkit-scrollbar{width:6px;}
+.scrollable-text::-webkit-scrollbar-thumb{background:#ff6ea9;border-radius:3px;}
+.cta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{background:var(--rose);color:var(--white);border:none;border-radius:16px;padding:16px 22px;font-size:18px;font-weight:800;cursor:pointer;box-shadow:var(--shadow);transition:transform .08s ease}
+.btn:active{transform:scale(.97)}
+.btn.alt{background:#fff;border:2px solid var(--rose);color:var(--rose)}
+.footer{padding:36px 18px;text-align:center;color:#6b2145;font-weight:700}
+#heartCanvas{position:fixed;inset:0;pointer-events:none;z-index:1;opacity:.4;}
+.popup-bg{position:fixed;inset:0;background:rgba(0,0,0,0.5);display:none;justify-content:center;align-items:center;z-index:50;}
+.popup{background:#fff1f7;padding:28px 36px;border-radius:24px;box-shadow:var(--shadow);text-align:center;max-width:400px;}
+.popup button{margin-top:16px;}
+.quiz-btn{margin:10px;display:inline-block;}
+.walk-road{position:relative;width:100%;height:150px;background:#fce8f2;border-radius:12px;margin-top:24px;overflow:hidden;}
+.walk-person{position:absolute;bottom:10px;width:32px;height:64px;background:#ff4f9a;border-radius:16px;animation:walkAnim 5s linear infinite;}
+.walk-person:nth-child(2){animation-delay:2s;left:-50px;}
+@keyframes walkAnim{0%{left:-50px}100%{left:calc(100% + 50px);}}
+</style>
+</head>
+<body>
+<canvas id="heartCanvas"></canvas>
+<div class="app">
+<header class="hero">
+<h1 class="glow-title">Happy 18th Birthday Labiba - From Omar 💖</h1>
+<p class="subtitle">Welcome My Queen! Omi here! I made this entire website for your 18th birthday because distance can't stop me from celebrating you haha 💖</p>
+<div class="nav">
+  <button data-tab="home">Home</button>
+  <button data-tab="journey">Our Journey</button>
+  <button data-tab="meaning">How Much You Mean</button>
+  <button data-tab="future">Future Plans</button>
+  <button data-tab="gifts">Digital Gifts</button>
+  <button data-tab="effects">Confetti & Balloons</button>
+  <button data-tab="game">Love Games</button>
+</div>
+</header>
+<main>
+<section id="home" class="section active">
+  <div class="card">
+    <h2>Home</h2>
+    <div class="scrollable-text bigpara block">
+You know babe, getting lucky is a part of life, some people either
+gets luck, some makes it, and i have conquered it by getting you in
+my life. My life was corrupted like completely, my past which made
+me change myself, being free with people that i never even saw in
+real life. Everything seemed messed up and i wanted to fix all of
+these. Overthinking about these made me loose interest from girls
+completely. Like before, I was always addicted to playing online
+games and didnt care about what was happening around my daily
+life, didnt care about anyone, nor myself. The righteous of love is
+always working for it, But i was someone who did not know what it
+was nor respected it, but still went to relationships that i didnt even
+care about. People started hating on me, I knew that no matter what i
+can never get that one faceless girl who always used to roam around
+my mind, who was my dream girl,
+I never knew that the faceless girl was you calling me to yourself to
+achieve you.
+It isnt like i did not like you before. I saw you when you were new in
+the school, I did like you, your glasses, The way you were smiling
+behind that mask well your eyes were representing all your
+expression behind that mask. But i didnt want to interrupt you and
+fail again as i always did and make myself even more famous but in
+a bad way, plus you seemed more into studies than these stuff so i
+thought to leave you alone and continue living myself alone. But
+that’s where the problem was, i always felt lonely. So after some
+days i really started feeling bad, got bored with my games, I needed
+someone, I wanted to give all my love to someone i wanted to prove
+that i can love too, I was alone. So i thought that i dont have any
+other optin other than trying. What’s the problem with trying? But that
+wasnt confirmed tho until our language class restarted and i started
+seeing you. I started falling for you even more, more and more.
+So yeah, I had to do something about us
+I dont want to mention his name, But you know him very well, I went
+and ask him for you ID’s, He did give me, but it wasnt yours, it was
+some random laiba from Ajman, I added her and kept talking with her
+and caught her, I understood she wasnt the one i was searching for, I
+asked her for what she have done this, She replied me that guy told
+her to do this, But she did mention another thing that, She has fallen
+for me while talking to me. But i blocked her becuase she wasnt the
+one i wanted, So i thought to find you myself. I searched up your
+name and did get your account, But my mind was still warning me
+that you are more into studies then all these, But still, Whats the
+matter with trying? I followed you and waited for 3 consecutive days,
+No response.
+So that’s when i thought to take help from someone that i never ever
+wanted to talk with, Shiza. 
+I told her to tell you to accept my follow request, I knew she wont
+say, nor you’ll accept. But it happened completely opposite, You did
+accept my follow. Without knowing how precious our future would be,
+without knowing how close we would get to each other, without
+knowing that in future we wont be live without each other, without
+knowing that every day, night, You’ll be in my mind, without knowing
+that when i say i love you I’ll actually mean it to someone, without
+knowing not the part of life, but life itself will be you, without knowing
+that i will get loved by someone this bad, without knowing that i will
+achieve my faceless girl, without knowing I’ll achieve my dream,
+without knowing I’ll achieve my everything, without knowing anything
+I’ve started the path to my heavenly sweetest heart starting with a
+“Yo”.
+The fact that a guy like me, Who doesnt even
+liked talking with their own friends, started
+giving you all the time that i had. You replying,
+You agreeing to be friends, everything looked
+super nice to me. I did loose my motivation
+when you sometime used to ignore, give less
+replies and all. But i have changed my mind to
+being on discipline rather than having
+motivation. I didnt wanted to give up this time. I
+wanted to try i wanted to succeed. I knew i
+would succeed becuase any girl used to get
+interested on me. But i wanted love, real love,
+not my past. Days after days, months after
+months, You got even closer to me after i have
+confessed to you that i have fallen for you.
+Your reaction did not amaze me cuz it was
+obvious that i would’nt do anything like that, i
+even said Wallah that i won’t, But i have pasted
+3 days cuz i hvae broken that Wallah, Just for
+you. What made me feel better was that you
+still didn’t leave me alone even after
+I have confessed you the truth. You
+still stuck by my side. I tried my best
+not hurting you cuz girls are usually
+more sensitive with these stuff more
+than being in relationship, cuz they
+are already not caring about us, if we
+force them to not care more, The
+results are daring. I felt myself, I knew
+that this is the first time i actually love
+someone this much, This is the first
+time a person made me feel right. I
+wanted to wait for you and i did. I
+didnt care how long it would have
+taken. I kept waiting, There was no
+way that i would let myself loose
+someone like you
+Your pictures was one of the best thing that i have
+experienced tho, Sorry i never told you this, I used to take
+your pics and decorate it in different ways, even
+sometimes attaching it with mine. There were so many
+stuff that i did that made me feel you being with myself. I
+myself didnt know the limit of my love for you, it felt
+limitless, for the first time in my life baby. I planned way
+before to propose you in your birthday, The idea of
+proposing in arabic was when Quranic sentences started
+coming in my feed’s videos. Well, that helped me so
+much for which im in the place where im right now. Like
+literally the happiness is unexplainable.
+We used to see each other in language class, Even you saw me in a better way, it was when it was your
+birthday. One of the most special day in our life. The day when it was your birthday, The proposal from me
+was ready, Until it was sent to you and i have got rejected. All my hopes seemed drained away right
+infront of me. But as i said, discipline. Thevery next day i was sad the whole day, You saw me being like
+that in language class and came home and asked me if anything was wrong. That’s when i felt cared for
+the first time. Then we started talking, Until i tried again. I knew i would fail again cuz you have already
+rejected, then i have sent the arabic sentence, With getting a reply from you that changed the face of both
+of your life and livelihood, compltely. That’s how all these glories were started. I, from the bottom of my
+heart, Started loving you extremely. I love you.
+...<br>
+    </div>
+    <div class="cta-row">
+      <button class="btn" onclick="showPopup('I Love You 💖')">Click Me 💕</button>
+      <button class="btn" onclick="showPopup('I Love You Even More 💗')">Click Me 💗</button>
+      <button class="btn" onclick="showPopup('Forever Yours jaaniii 💞')">Click Me 💞</button>
+    </div>
+  </div>
+</section>
+
+<section id="journey" class="section">
+  <div class="card">
+    <h2>Our Journey</h2>
+    <div class="scrollable-text bigpara block">
+We started being to each other, talking about each other, sharing each other
+everything, From morning to afternoon, to evening then till night. It was like you were
+digging, then burrying more love inside my heart, Text after text. I felt like i have won
+everything, literally everything in my life, Which was actually true. The way we started
+getting closer in our texts made me promise to myself that, If not you, nobody else. And
+even in this day i promise myself this, and i will keep it forever. We kept seeing each
+other in language classes. Our love kept growing. And the best part, You came to my
+bus and held my hands for a long time. 
+The day that you wanted to show me off to
+everyone, Happy boyfriend’s day. I literally felt
+to dance just by seeing myself in your story like
+this was the first time someone is actually
+keeping me open to everyone. Like many, i
+mean everyone i met believes in secrecy of
+relationship, something that i never liked. A
+relationsip should be private but not secret,
+Everybody should know about our relationship
+but nothing about us. That is what i believed.
+Until the day came that have corrupted our
+relationship. 
+4th october, 2023, The day i actually felt broken for
+the first time. After i was done with my school, i
+have entered my bus seeing you sitting in the
+back, was wondering why would you go sit so far
+cuz you usually sit front to see me. You werent
+even looking at me, I sat and kept looking back
+like a million times but still couldn’t even see your
+eyes for once. I went home and texted you, Until i
+found myself getting blocked by you. I was really
+confused. 
+My brain got mixed, “Did past occur again?” I became really scared, I couldn’t
+breath nicely. Opened snapchat, and the texts that you gave me in snap made
+me break completely. I felt like my life is falling right infront of me, I knew that
+whatever you heard about me was all false. I wasn’t a bad guy. Then i started
+explaining you, text after text. Essays after essays. You weren’t believing me,
+you know, who would? The next day i went to school then to my class, The
+way i started crying infront of my classmates they couldn’t even believe that it
+was me, like crying for a girl? I was crying really badly, I lost my motivation
+once more, But i still kept on telling you the truth. And baby, Someone like you
+is extremely hard to find. You were the first one who actually understood me
+and got back with me. Like literally you have accepted my apology and got
+back with me, I knew that you actually love me, a lot
+Even after accepting my apologies, You
+were not talking with me like how you
+used to, But i still loved you the same, I
+know you did too, A movement of a rock
+does not do any affect to the world. We
+both did not care about those small
+moves from others and started building
+up our relationship. 
+Love is strange, It feels like the view of yours
+towards the world have changed, The ones who
+loved understands, That no matter what, The most
+precious angel of angels would look like a dirty
+makeup brush infront of your own girl. Literally
+strange. My love for you is still growing baby and it
+always will. 
+I knew that this is the best relationship in
+my life, I know I’ll marry you, I knew
+everything. And I’m confident enought to
+tell you that yes, in future we’ll marry. As i
+said before, If not you, nobody else. We’ll
+for sure In-Sha-Allah<br>
+...<br>
+    </div>
+    <div class="walk-road">
+      <div class="walk-person"></div>
+      <div class="walk-person"></div>
+    </div>
+  </div>
+</section>
+
+<section id="meaning" class="section">
+  <div class="card">
+    <h2>How Much You Mean</h2>
+    <div class="scrollable-text bigpara block">
+After fighting for ourselves, We built up the most beautiful relationship in the world, We
+never give up on each other and kept on supporting each other, if anything happened
+in school again, You would ask me questions about it instead of blocking like before,
+And i used to reply happily, Cuz you were question becuase you care. I really love how
+much you care about me labu i really love every aspwct of yours. I am still and always
+will be traumatized in the happy moments instead of the bad ones that we had
+together. I love you unconditionally, I dont want anything from you, I want you. I always
+wanted to meet with you, stay with you. One of the best day in my life, Saturday’s
+Annual day, yes we couldn’t talk, but we both were still interacting with each other the
+whole time, I still did not forgive myself to not be able to bring you food. I just left you
+like that hungry, I did try alot but couldn’t succeed baby I’m really very sorry, in bus i
+was in tears for not being able to do anything and after going home and seeing the
+snap from you being in car made me feel even more bad. Like your’e my girl and were
+hungry the fucking day and i could not do anything at all. I’m sorry for that day baby,
+extremely very sorry.
+I want to provide you everything, everything that you want,
+from love to literally anything. I just want you happy. Even if
+you get mad about anything i have the rest of my life to
+apologize you. I am so in love that i will spend the rest of my
+life apologizing you. I dont know how a person can love this
+much, I never knew i can love someone this much. You
+literally erased every sadness and my past in my life. You
+brought happiness to my life baby. If i am smiling today,
+Your’e the reason behind it.
+I value you alot baby sometimes there could be misunderstandings, But trust me if it is there, i
+really dont mean it, You know that how much i love so i would never mean to do anything that hurt
+you baby. I always think, overthink even a small little movement of yours, If you call me bby
+sometimes suddenly i stare at it until your next text. My life feels so comfortabe when your’e
+happy, But when your’e mad or sad baby trust me i don’t feel good at all, Am not just saying in
+words but physically almost my whole livelihood gets slower, I cant stay without you. You know
+almost no boys would stay for what you did to me in that last week. You almost left me. But i knew
+your small misunderstanding will destroy a beautiful relationship, I know you baby, very well. If not
+today, then tomorrow, we both will regret. I stayed and made you understand that the most
+important aspect of your life is never to give up. I know that because of me there are some of the
+major problems that is affecting your life but you love me, If we have to succeed we have to
+handle it, suffer now surf tomorrow.
+When we first met, I got attracted to you even
+more and fell for you even more.It literally
+lightened up my heart like spark baby, I really
+loved the unique self of yours, I really admire it.
+The way you were so comfortable with me. Yeah
+i know i was shaking but you made me feel
+confident baby, the way you were hugging me,
+kissing me, touching me, keep your hands on my
+shoulders made me feel like a husband.
+Over time, my love for you deepened for you baby.
+Everything you did made me in love with you even
+more. our connection became stronger day by day
+which i loved alot, this does not happen in most of the
+relationships. I began to recognize the importance of
+your presence in my life, not just as a partner, but as a
+confidant, a source of strength, and a source of
+everything. My love grew from a unique feeling that i
+got from you. Nobody ever made me feel like that. I
+always want to invest your happiness even more, You
+became the central part of my life. Noone can love the
+way i do, cuz everyone does not have you.
+My love isn’t just a emotion for you right now,
+But a commitment. You do as i like, You do as
+i want, I love everything that you do. Literally
+everything. My dream girl. You know
+whenever i am opening instagram i will always
+have a smile, If your mood is good I’ll smile
+even more, but when your mood is not good
+I’ll be pressured with huge tension becuase i
+love you more than myself, if i can’t handle
+my own sadness how would i do the triple of
+that which is you? But still i be like a good
+boyfriend and handle everything that happens,
+everything that makes you sad and anger,
+sometimes forget about myself you yourself
+dont know what you get ma for what will i
+know, but surprisingly i even handle that too,
+it’s not just only that i can, But also our strong
+bond, Our strong relationship that we built
+together. Let’s support each other until we get
+married baby
+I love you alot labu, Like alot. I want you to know that no matter what, I wont leave you. I will understand
+you, I will trust you. I pomise, I’ll listen to you in everything you say and agree with you. You will get
+everything you want just ask me once. I’m more like a husband to you so you should ask. I will never
+give up on you and i promise we will end up marrying, we already have a lot of signs for this. Love is
+stronger than time, so future can’t change anything. Let’s work on each other and never give up labu.
+Trust me i will always be there for you. I will always keep you happy. I will study and work hard for you
+babe. I will confess and impress everyone in your family and bring you to my home, Our home, And we
+will live our happy life with our Omar and Labiba Jr. I will not let you feel less in anything. Eveything you
+do will affect my life baby. If you say a bird is an aeroplane, then a bird is an aeroplane. The kisses you
+give me are priceless. Not a 10 min walk but i can travel the whole world just to see you and get kisses
+from you. I love it when you touch me, it feels like i am actually your husband, that is why i always want
+to hold your hand and walk, whenever you talk i just stare at you cuz you talk completely like me, you
+speak all the words that i usually do, it’s like we are actually a married couple and our energy is exact
+same, It’s actually same.
+Sometimes we choose our ego and dont talk with each other for a whole day, But ego is a part of human
+feelings. We should work on stopping it and be more mature into or relationship and stop the arguments.
+There are so many that says every relationship have arguments, But Quran says a mature relationship
+wouldn’t have any arguments. The male respect the female more than anything, And the woman obey it.
+That’s all it takes labu. I really Love You so much, a lot means like a lot. I can’t express. Everybody has a
+heart, But everybody does not know to love.
+<br>
+...<br>
+    </div>
+    <div class="cta-row">
+      <button class="btn" onclick="showPopup('I Love you 💖')">Click Me 💖</button>
+      <button class="btn" onclick="showPopup('I Really Love You 💗')">Click Me 💗</button>
+    </div>
+  </div>
+</section>
+
+<section id="future" class="section">
+  <div class="card">
+    <h2>Future Plans</h2>
+    <div class="scrollable-text bigpara block">
+Omg omggg babe I’m literally shaking just thinking about this 😭 like our future together makes my heart explode with happiness. Imagine us years from now living our crazy, beautiful, perfect life together, just like we always dreamed. I see us not just in big moments but in all the tiny ones too, like making breakfast together and stealing bites from each other’s plates or laughing at the dumbest jokes that nobody else would understand.
+
+I imagine us having our own little corner of the world, a place that’s ours, full of memories and love. Walls covered with all the pictures we’ve taken, random notes left for each other, and maybe a plant or two that we argue about who waters more. I see us planning trips sometimes messy, sometimes spontaneous, road trips with no destination, watching sunsets in silence while holding each other, feeling like time doesn’t exist.
+
+Even when life gets hard with exams, work, or stress, we’ll handle it together. When everything feels like chaos, we’ll be each other’s calm, each other’s safe place. We’ll be laughing in the middle of struggles, making up in minutes, and supporting each other in ways no one else could understand.
+
+I see us making little traditions like weekly movie nights, midnight snacks in bed, random dance-offs in the living room, and celebrating silly things just because we can. We’ll grow together, becoming stronger, smarter, and better versions of ourselves while always keeping each other at the center of our lives.
+
+My favorite part of our future is just us being us. No pretenses, no masks, just messy, loud, crazy, perfect us. Every day I’ll choose you again, always, in every lifetime, in every universe. You will always be mine, my safe place, my happiness, my everything.<br>
+...<br>
+    </div>
+    <div class="cta-row">
+      <button class="btn" onclick="showPopup('Mission: Our Love 💖')">Click Me</button>
+    </div>
+  </div>
+</section>
+
+<section id="gifts" class="section">
+  <div class="card">
+    <h2>Digital Gifts</h2>
+    <div class="bigpara block">Click the button below for a surprise animation!!!!
+      thas allll i can give u rn babyyy
+    </div>
+    <button class="btn" id="giftBtn">Click Me</button>
+  </div>
+</section>
+
+<section id="effects" class="section">
+  <div class="card">
+    <h2>Confetti & Balloons</h2>
+    <button class="btn" id="confettiBtn">Confetti from top</button>
+    <button class="btn alt" id="balloonBtn">Balloons from top</button>
+    <p class="bigpara">Click anywhere on page to make confetti appear too!</p>
+  </div>
+</section>
+
+<section id="game" class="section">
+  <div class="card" id="quizCard">
+    <h2>Love Game</h2>
+    <p class="bigpara">Score 4/5 to see a secret.</p>
+    <button class="btn" id="startQuizBtn">Start</button>
+    <div id="quizContainer"></div>
+  </div>
+</section>
+</main>
+<footer class="footer">© 2025 Omar. All rights reserved. MUAHHHHH</footer>
+
+<div class="popup-bg" id="popupBg">
+  <div class="popup">
+    <p id="popupText"></p>
+    <button class="btn" onclick="closePopup()">Close</button>
+  </div>
+</div>
+
+<script>
+// Tabs
+document.querySelectorAll('.nav button').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));
+    document.getElementById(btn.dataset.tab).classList.add('active');
+  })
+});
+
+// Popup functions
+function showPopup(text){
+  document.getElementById('popupText').innerHTML=text;
+  document.getElementById('popupBg').style.display='flex';
+}
+function closePopup(){
+  document.getElementById('popupBg').style.display='none';
+}
+
+// Hearts canvas
+const heartCanvas=document.getElementById('heartCanvas');
+const htx=heartCanvas.getContext('2d');
+let hearts=[];
+function resize(){heartCanvas.width=innerWidth;heartCanvas.height=innerHeight;}
+addEventListener('resize',resize);resize();
+function spawnHeart(){if(hearts.length>20) return;hearts.push({x:Math.random()*innerWidth,y:-20,s:10+Math.random()*12,vy:0.5+Math.random()*0.6,life:0});}
+function drawHeart(x,y,s){htx.save();htx.translate(x,y);htx.rotate(Math.PI/4);htx.fillStyle='rgba(255, 79, 154, 0.28)';htx.beginPath();htx.moveTo(0,0);htx.bezierCurveTo(0,-s, -s,-s, -s,0);htx.bezierCurveTo(-s,s, 0,s, 0,s*1.4);htx.bezierCurveTo(0,s, s,s, s,0);htx.bezierCurveTo(s,-s, 0,-s, 0,0);htx.fill();htx.restore();}
+function heartTick(){if(Math.random()<0.02) spawnHeart();htx.clearRect(0,0,heartCanvas.width,heartCanvas.height);hearts.forEach(h=>{h.y+=h.vy;h.life+=0.01;drawHeart(h.x,h.y,h.s)});hearts=hearts.filter(h=>h.y<innerHeight+40);requestAnimationFrame(heartTick);}
+heartTick();
+
+// Confetti and Balloons
+function burst(type,x,y,count=24){
+  for(let i=0;i<count;i++){
+    const el=document.createElement('div');
+    el.style.position='fixed';el.style.left=x+'px';el.style.top=y+'px';
+    const ang=Math.random()*Math.PI*2;
+    const sp=3+Math.random()*4;
+    const vx=Math.cos(ang)*sp;
+    const vy0=Math.sin(ang)*sp + (type==='balloon'? -2: -1);
+    const size=6+Math.random()*10;
+    el.style.width=size+'px'; el.style.height=size+'px';
+    el.style.borderRadius = type==='balloon'? '50%' : '4px';
+    el.style.background = type==='balloon'? '#ff8fc0' : `hsl(${Math.random()*360} 90% 60%)`;
+    el.style.zIndex=40;
+    document.body.appendChild(el);
+    let t=0,x0=x,y0=y;
+    const fall=()=>{
+      t+=0.016;
+      x0+=vx;
+      y0+=vy0 + t*(type==='balloon'? -0.2:3.2);
+      el.style.transform=`translate(${x0-x}px, ${y0-y}px)`;
+      if(y0>innerHeight+60||x0<-60||x0>innerWidth+60) el.remove();
+      else requestAnimationFrame(fall);
+    }
+    fall();
+  }
+}
+document.getElementById('confettiBtn').addEventListener('click',()=>{burst('confetti',innerWidth/2,0,60);});
+document.getElementById('balloonBtn').addEventListener('click',()=>{burst('balloon',innerWidth/2,0,20);});
+document.body.addEventListener('click',()=>{burst('confetti',Math.random()*innerWidth,Math.random()*innerHeight,10);});
+
+// Digital gift typing
+document.getElementById('giftBtn').addEventListener('click',()=> {
+  let message = "Muahhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh 💖";
+  let i = 0;
+  showPopup('');
+  function typeWriter() {
+    if (i < message.length) {
+      document.getElementById('popupText').innerHTML += message.charAt(i);
+      i++;
+      setTimeout(typeWriter, 100);
+    }
+  }
+  typeWriter();
+});
+
+// Love Game Quiz
+const quizQuestions=[
+  {q:"What's the nickname that you call me with the most?",a:"bby",opts:["bby","sweetheart","jaani","bunny"]},
+  {q:"What do I like the most?",a:"you",opts:["pizza","You","burger","expired macroni"]},
+  {q:"If you're offline, what do you think I do?",a:"watch your pics",opts:["dance","sing","watch your pics","complete school work"]},
+  {q:"When our relationship first started, who was the first person that I hated?",a:"areez",opts:["areez","elham","your cousins","your Friends"]},
+  {q:"What I first gifted you?",a:"chocolate",opts:["chocolate","chips","bracelet","perfume"]}
+];
+let currentQ=0,score=0;
+document.getElementById('startQuizBtn').addEventListener('click',startQuiz);
+function startQuiz(){currentQ=0;score=0;showQuestion();}
+function showQuestion(){
+  const qd=quizQuestions[currentQ];
+  let html=`<p class="bigpara">${qd.q}</p>`;
+  qd.opts.forEach(o=>{html+=`<button class="btn quiz-btn" onclick="answerQuiz('${o.toLowerCase()}')">${o}</button>`;});
+  document.getElementById('quizContainer').innerHTML=html;
+}
+function answerQuiz(ans){
+  if(ans===quizQuestions[currentQ].a) score++;
+  currentQ++;
+  if(currentQ<quizQuestions.length) showQuestion();
+  else finishQuiz();
+}
+function finishQuiz(){
+  if(score>=4){
+    showPopup('<span style="font-weight:900;font-size:22px;color:#ff4f9a;text-shadow:0 0 12px #ff6ea9;">Secret Unlocked:</span><br>The first time when I saw you in Bangla class, I randomly thought "Omar imagine this girl become your wife." Wallahi I thought that and idk how it actually happened. Another secret: I once walked kms just to get data and talk to you in Bangladesh tho we weren’t friends nor I had electricity, literally the longest walk of my life.');
+    for(let i=0;i<50;i++) spawnHeart();
+  }else{
+    showPopup('You need 4/5 to unlock the secret you dummy, dont knwo ab meee huhhh??? Try again!');
+  }
+}
+</script>
+</body>
+</html>
